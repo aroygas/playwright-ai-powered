@@ -1,0 +1,51 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "https://restful-booker.herokuapp.com/booking",
+    "headers": {
+      "Accept": "application/json",
+      "Cookie": "***"
+    },
+    "body": {
+      "firstname": "Evans",
+      "lastname": "Reynolds",
+      "totalprice": 667,
+      "depositpaid": false,
+      "bookingdates": {
+        "checkin": "2027-01-01",
+        "checkout": "2027-01-08"
+      },
+      "additionalneeds": "Parking"
+    }
+  },
+  "response": {
+    "status": 200,
+    "durationMs": 161,
+    "headers": {
+      "content-length": "201",
+      "content-type": "application/json; charset=utf-8",
+      "date": "Thu, 10 Dec 2026 16:36:11 GMT",
+      "etag": "W/\"c9-ej4e2E3kN9TtBobZ7+UlfBS803o\"",
+      "nel": "{\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}",
+      "report-to": "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=Pj6IXfp77KvPz6wze0cYL0mVK1SodWF40dve07hN4rg%3D\\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\\u0026ts=1796920571\"}],\"max_age\":3600}",
+      "reporting-endpoints": "heroku-nel=\"https://nel.heroku.com/reports?s=Pj6IXfp77KvPz6wze0cYL0mVK1SodWF40dve07hN4rg%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1796920571\"",
+      "server": "Heroku",
+      "via": "1.1 heroku-router",
+      "x-powered-by": "Express"
+    },
+    "body": {
+      "bookingid": 2731,
+      "booking": {
+        "firstname": "Evans",
+        "lastname": "Reynolds",
+        "totalprice": 667,
+        "depositpaid": false,
+        "bookingdates": {
+          "checkin": "2027-01-01",
+          "checkout": "2027-01-08"
+        },
+        "additionalneeds": "Parking"
+      }
+    }
+  }
+}
