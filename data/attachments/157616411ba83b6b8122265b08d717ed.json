@@ -1,0 +1,51 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "https://restful-booker.herokuapp.com/booking",
+    "headers": {
+      "Accept": "application/json",
+      "Cookie": "***"
+    },
+    "body": {
+      "firstname": "Percival",
+      "lastname": "Greenfelder",
+      "totalprice": 360,
+      "depositpaid": false,
+      "bookingdates": {
+        "checkin": "2027-01-13",
+        "checkout": "2027-01-14"
+      },
+      "additionalneeds": "Breakfast"
+    }
+  },
+  "response": {
+    "status": 200,
+    "durationMs": 184,
+    "headers": {
+      "content-length": "209",
+      "content-type": "application/json; charset=utf-8",
+      "date": "Thu, 17 Dec 2026 08:14:15 GMT",
+      "etag": "W/\"d1-IY64L94LqzTYN1npunVinHryFls\"",
+      "nel": "{\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}",
+      "report-to": "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=AF2ZrChBI0QeCTVVrFqzQ%2FMoJ4LdjdnCgdpa%2FobRIkg%3D\\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\\u0026ts=1797495255\"}],\"max_age\":3600}",
+      "reporting-endpoints": "heroku-nel=\"https://nel.heroku.com/reports?s=AF2ZrChBI0QeCTVVrFqzQ%2FMoJ4LdjdnCgdpa%2FobRIkg%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1797495255\"",
+      "server": "Heroku",
+      "via": "1.1 heroku-router",
+      "x-powered-by": "Express"
+    },
+    "body": {
+      "bookingid": 1889,
+      "booking": {
+        "firstname": "Percival",
+        "lastname": "Greenfelder",
+        "totalprice": 360,
+        "depositpaid": false,
+        "bookingdates": {
+          "checkin": "2027-01-13",
+          "checkout": "2027-01-14"
+        },
+        "additionalneeds": "Breakfast"
+      }
+    }
+  }
+}
