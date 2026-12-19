@@ -1,0 +1,51 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "https://restful-booker.herokuapp.com/booking",
+    "headers": {
+      "Accept": "application/json",
+      "Cookie": "***"
+    },
+    "body": {
+      "firstname": "Cristal",
+      "lastname": "Franecki",
+      "totalprice": 750,
+      "depositpaid": true,
+      "bookingdates": {
+        "checkin": "2027-01-16",
+        "checkout": "2027-01-21"
+      },
+      "additionalneeds": "Late checkout"
+    }
+  },
+  "response": {
+    "status": 200,
+    "durationMs": 244,
+    "headers": {
+      "content-length": "208",
+      "content-type": "application/json; charset=utf-8",
+      "date": "Sat, 19 Dec 2026 07:37:27 GMT",
+      "etag": "W/\"d0-0/SKozR93JYf9p/H5icqnuvasXc\"",
+      "nel": "{\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}",
+      "report-to": "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=HWLSzgs6Q7OasuLomChubeDKmTRkMi6cfrikCDo8aA8%3D\\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\\u0026ts=1797665847\"}],\"max_age\":3600}",
+      "reporting-endpoints": "heroku-nel=\"https://nel.heroku.com/reports?s=HWLSzgs6Q7OasuLomChubeDKmTRkMi6cfrikCDo8aA8%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1797665847\"",
+      "server": "Heroku",
+      "via": "1.1 heroku-router",
+      "x-powered-by": "Express"
+    },
+    "body": {
+      "bookingid": 3531,
+      "booking": {
+        "firstname": "Cristal",
+        "lastname": "Franecki",
+        "totalprice": 750,
+        "depositpaid": true,
+        "bookingdates": {
+          "checkin": "2027-01-16",
+          "checkout": "2027-01-21"
+        },
+        "additionalneeds": "Late checkout"
+      }
+    }
+  }
+}
